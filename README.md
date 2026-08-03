@@ -1,13 +1,14 @@
-# Energy Analyzer 🚀
+# Energy Analyzer 🔋
 
-A simple Python project that analyzes user energy levels and provides feedback.
+A simple Python project to analyze energy usage and provide basic insights.
 
 ## Features
-- Input validation (0–100)
-- Multiple energy levels
-- Dynamic user feedback
+- Analyze energy data
+- Simple and clean Python structure
+
+## Technologies
+- Python
 
 ## How to Run
-
 ```bash
 python main.py
